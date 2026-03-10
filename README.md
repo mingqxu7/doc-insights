@@ -30,6 +30,7 @@ Use this repository as a reference when building out your own RAG application or
 - Infrastructure-as-code for deploying directly to [Vercel](https://vercel.com/) & [Render](https://render.com/)
 - Continuous deployments provided by Vercel & Render.com. Shipping changes is as easy as merging into your `main` branch.
 - Production & Preview environments for both Frontend & Backend deployments! Easily try your changes before release.
+- Frontend CI for linting and TypeScript typechecking on pull requests
 - Robust local environment setup making use of [LocalStack](https://localstack.cloud/) & [Docker](https://www.docker.com/) compose
 - Monitoring & Profiling provided by [Sentry](https://sentry.io/welcome/)
 - Load Testing provided by [Loader.io](https://loader.io/)
@@ -74,5 +75,7 @@ We also have a dedicated [#sec-insights channel on our Discord](https://discord.
 
 ## Contributing 💡
 We remain very open to contributions! We're looking forward to seeing the ideas and improvements the LlamaIndex community is able to provide.
+
+For frontend-only changes, the repository now runs GitHub Actions checks for `npm run lint` and `npm run typecheck` in `frontend/`. You can run the same checks locally before opening a PR.
 
 Huge shoutout to [**@Evanc123**](https://github.com/Evanc123) for his fantastic work building the frontend for this project!
